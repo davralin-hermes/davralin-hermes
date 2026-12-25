@@ -1,6 +1,11 @@
 # https://github.com/davralin/davralin/blob/main/.github/workflows/metrics.yml
 # Thanks!
 name: Metrics
+
+# Metrics commits the generated SVG files back to this repository.
+permissions:
+  contents: write
+
 on:
   # Schedule updates (daily)
   schedule: [{cron: "37 13 * * *"}]
